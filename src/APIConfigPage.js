@@ -183,7 +183,7 @@ const APIConfigPage = () => {
         {config.authType === 'Bearer Token' && (
           <div>
             <label style={formStyles.label}>Token:</label>
-            <input
+            <inputnp 
               type="text"
               name="token"
               value={config.token}
